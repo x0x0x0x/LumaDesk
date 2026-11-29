@@ -1,2 +1,0 @@
-1b8e92d69b8337104deded41517dde34f9dda22d4ef92fe72c84c667f3268ca5  LumaDesk-3.3.0-Windows.zip
-e05068435390f43eaf269204017db7c43ac9a5e0bcde5e46a4cdd1db195ccd4c  LumaDesk-Server-Ubuntu18-Native.zip
